@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Digital Clock</title>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="clock">
+    <p class="label">LOCAL TIME</p>
+
+    <div class="time" role="timer" aria-label="Current time">
+      <span class="digits" id="hours">00</span>
+      <span class="colon">:</span>
+      <span class="digits" id="minutes">00</span>
+      <span class="colon">:</span>
+      <span class="digits" id="seconds">00</span>
+    </div>
+
+    <p class="period" id="period">AM</p>
+
+    <div class="date">
+      <p id="day">Day</p>
+      <p id="fullDate">Date</p>
+    </div>
+
+    <div class="format" role="group" aria-label="Time format">
+      <button type="button" id="btn12" aria-pressed="true">12-hour</button>
+      <button type="button" id="btn24" aria-pressed="false">24-hour</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

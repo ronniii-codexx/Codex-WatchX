@@ -1,0 +1,133 @@
+/* Colors: change them here */
+:root {
+  --blue: #1746A2;
+  --white: #FFFFFF;
+  --background: #F1F5FD;
+  --line: #D5DFF3;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+  background: var(--background);
+  color: var(--blue);
+  font-family: "Outfit", "Poppins", sans-serif;
+}
+
+.clock {
+  width: 100%;
+  max-width: 680px;
+  padding: clamp(28px, 6vw, 52px) 16px;
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-top: 8px solid var(--blue);
+  border-radius: 28px;
+  text-align: center;
+}
+
+.label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.3em;
+}
+
+/* Time */
+.time {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 16px;
+  font-size: clamp(2.8rem, 15vw, 7rem);
+  font-weight: 700;
+  line-height: 1.1;
+}
+
+/* Fixed width stops the numbers from shifting each second */
+.digits {
+  width: 1.25em;
+}
+
+.colon {
+  width: 0.3em;
+  position: relative;
+  top: -0.07em;
+  opacity: 0.45;
+}
+
+.period {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 4px 20px;
+  border: 2px solid var(--blue);
+  border-radius: 999px;
+  font-weight: 700;
+}
+
+.period[hidden] {
+  display: none;
+}
+
+/* Date */
+.date {
+  margin: 28px 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+
+#day {
+  font-size: clamp(1.5rem, 5vw, 2rem);
+  font-weight: 600;
+}
+
+#fullDate {
+  margin-top: 4px;
+  font-size: clamp(1rem, 3.5vw, 1.2rem);
+}
+
+/* Buttons */
+.format {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  min-width: 120px;
+  padding: 12px 20px;
+  border: 2px solid var(--blue);
+  border-radius: 12px;
+  background: var(--blue);
+  color: var(--white);
+  font: 600 1rem "Outfit", "Poppins", sans-serif;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+button:hover {
+  background: #103477;
+  color: var(--white);
+}
+
+/* The format not in use is outlined */
+button[aria-pressed="false"] {
+  background: var(--white);
+  color: var(--blue);
+}
+
+button[aria-pressed="false"]:hover {
+  background: var(--background);
+}
+
+button:focus-visible {
+  outline: 3px solid var(--blue);
+  outline-offset: 3px;
+}
